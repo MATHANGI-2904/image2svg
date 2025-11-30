@@ -1,0 +1,13 @@
+# fastapi
+# uvicorn
+# python-multipart
+
+
+fastapi
+uvicorn[standard]
+python-multipart
+vtracer
+pillow
+rembg
+onnxruntime
+# pymatting
